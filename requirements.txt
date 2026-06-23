@@ -1,0 +1,15 @@
+# === Core (agentes de IA) ===
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+
+# === Dashboard (painel web) ===
+streamlit>=1.45.0
+plotly>=6.0.0
+
+# === Notificações ===
+# (usa smtplib da stdlib pra e-mail — sem dependência extra)
+# Z-API / Evolution API pro WhatsApp é via requests (já na stdlib não,
+# mas o requests vem junto com o streamlit)
+
+# === Agendamento (opcional, pra rodar como serviço) ===
+schedule>=1.2.0
